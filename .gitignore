@@ -1,0 +1,14 @@
+node_modules/
+build/
+ios/App/App/public/
+ios/App/App/capacitor.config.json
+ios/App/CapApp-SPM/symlinks/
+DerivedData/
+xcuserdata/
+.DS_Store
+# signing secrets must never be uploaded
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+ios_key*

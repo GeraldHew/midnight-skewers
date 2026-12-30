@@ -1,0 +1,14 @@
+{
+  "name": "midnight-skewers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Midnight Skewers, a night-market cooking roguelike for iPhone",
+  "scripts": { "sync": "cap sync ios" },
+  "dependencies": {
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/preferences": "^9.0.3"
+  },
+  "devDependencies": { "@capacitor/cli": "^9.2.1" }
+}

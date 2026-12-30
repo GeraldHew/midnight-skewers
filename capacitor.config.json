@@ -1,0 +1,8 @@
+{
+  "appId": "com.midnightskewers.app",
+  "appName": "Midnight Skewers",
+  "webDir": "www",
+  "backgroundColor": "#07282d",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "allowsLinkPreview": false },
+  "plugins": { "SystemBars": { "style": "DARK" } }
+}
